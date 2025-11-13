@@ -1,0 +1,124 @@
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: HiraMinProN-W3, sans-serif;
+}
+
+h1 {
+    color: #032570;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+    font-family: HiraMinProN-W3, sans-serif;
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: auto;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="month"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="none" stroke="black" stroke-width="2" d="M2 7 L12 17 22 7z"/></svg>') no-repeat right 10px center;
+    background-size: 12px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+input[type="submit"],
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #032570;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #054195;
+    transform: translateY(-3px);
+}
+
+input[type="submit"]:active,
+button:active {
+    transform: scale(0.98);
+}
+
+a {
+    display: block; /* ブロック要素として表示 */
+    margin: 20px auto 0; /* 上部にマージンを追加し、中央に配置 */
+    text-decoration: none;
+    color: #fff;
+    background-color: #032570;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    width: 200px; /* 幅を指定 */
+    padding: 10px 0; /* パディングを追加 */
+}
+
+a:hover {
+    background-color: #054195;
+}
+table {
+    width: 100%;
+    border-collapse: collapse; /* テーブルの枠線を隣接するセルと結合 */
+    margin-top: 30px;
+    font-family: HiraMinProN-W3; /* 使用するフォント */
+    border: 1px solid #ddd; /* テーブル全体の枠線 */
+}
+
+th, td {
+    border: 1px solid #ddd; /* セルごとの枠線 */
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #032570;
+    color: #fff;
+}
+.error {
+    color: red;
+    margin-top: 15px;
+}

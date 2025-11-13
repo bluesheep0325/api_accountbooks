@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../../static/CSS/style.css">
+    <title>記録一覧</title>
+</head>
+<body>
+    <div class="form-container">
+        <h1>記録検索</h1>
+        <form action="/accountbooks/find_by_month/" method="post">
+            <label for="month">対象年月</label>
+            <input type="month" id="month" name="month" min="2000-01" max="2099-12" required>
+            <br>
+            <input type="submit" value="表示">
+        </form>
+
+        {% if results %}
+        <h2>検索結果</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>日付</th>
+                    <th>種別</th>
+                    <th>内訳</th>
+                    <th>金額</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in results %}
+                <tr>
+                    <td>{{ item.id }}</td>
+                    <td>{{ item.date }}</td>
+                    <td>{{ item.type }}</td>
+                    <td>{{ item.breakdown }}</td>
+                    <td>{{ item.amount }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+        <a href="/accountbooks">メインメニューに戻る</a>
+    </div>
+</body>
+</html>

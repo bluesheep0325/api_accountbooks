@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../../static/CSS/style.css">
+    <title>記録削除</title>
+</head>
+<body>
+    <div class="form-container">
+        <h1>記録削除</h1>
+        {% if ids %}
+        <form action="/accountbooks/delete_accountbook/" method="post">
+            <label for="id">削除対象ID:</label>
+            <select name="id" id="id" required>
+                {% for id in ids %}
+                <option value="{{id['id']}}">{{id['id']}}</option>
+                {%endfor%}
+            </select>
+            <br>
+            <input type="submit" value="削除">
+        </form>
+        {% else %}
+        <h2>記録が存在しません</h2>
+        {% endif %}
+
+        {% if success %}
+        <h2>{{ success }}</h2>
+        {% endif %}
+        <a href="/accountbooks">メインメニューに戻る</a>
+    </div>
+</body>
+</html>
